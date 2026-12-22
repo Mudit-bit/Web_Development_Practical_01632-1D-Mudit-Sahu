@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #1f2933;
+    background-color: #eef2f7;
+}
+
+/* ---------- Header ---------- */
+.hero {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 16px 32px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.hero h1 {
+    margin: 16px 0 4px;
+    font-size: 2.2rem;
+}
+
+.hero p {
+    margin: 0 0 16px;
+}
+
+.hero nav a {
+    display: inline-block;
+    margin: 4px;
+    padding: 8px 16px;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+}
+
+.hero nav a:hover {
+    background-color: #ffffff;
+    color: #1e3a5f;
+}
+
+/* ---------- Sections ---------- */
+main {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #2f6690;
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #1e3a5f;
+}
+
+.details-list {
+    padding-left: 20px;
+}
+
+/* ---------- Schedule table ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #c9d3df;
+}
+
+th {
+    background-color: #2f6690;
+    color: #ffffff;
+}
+
+tbody tr:hover {
+    background-color: #fff8e6;
+}
+
+a {
+    color: #2f6690;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ---------- Mobile layout ---------- */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    th, td {
+        padding: 8px 6px;
+        font-size: 0.9rem;
+    }
+}

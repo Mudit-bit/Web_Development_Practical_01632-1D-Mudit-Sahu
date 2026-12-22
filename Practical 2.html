@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Tech Fest 2027 - Event Registration</title>
+</head>
+<body>
+    <!-- Purpose: Online registration form for the college event "TechVista 2027". -->
+
+    <header>
+        <h1>TechVista 2027</h1>
+        <p>
+            TechVista is our annual college technical fest. Join us for coding contests,
+            project showcases and cultural performances. Fill in the form below to
+            register your participation.
+        </p>
+    </header>
+
+    <hr>
+
+    <main>
+        <h2>Registration Form</h2>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Participant Details</legend>
+
+                <p>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name"
+                           minlength="3" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email"
+                           placeholder="you@example.com" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="10-digit mobile number"
+                           pattern="[0-9]{10}"
+                           title="Enter a 10-digit phone number"
+                           required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob" required>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Event Category</legend>
+
+                <p>
+                    <label for="category">Select a category (dropdown):</label><br>
+                    <select id="category" name="category" required>
+                        <option value="">-- Choose a category --</option>
+                        <option value="coding">Coding Contest</option>
+                        <option value="project">Project Showcase</option>
+                        <option value="cultural">Cultural Event</option>
+                        <option value="sports">Sports</option>
+                    </select>
+                </p>
+
+                <p>
+                    Participation type:<br>
+                    <input type="radio" id="individual" name="type" value="individual" required>
+                    <label for="individual">Individual</label>
+                    <input type="radio" id="team" name="type" value="team">
+                    <label for="team">Team</label>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <p>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I accept the event terms and conditions.</label>
+            </p>
+
+            <p>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </p>
+
+        </form>
+    </main>
+</body>
+</html>
